@@ -71,6 +71,9 @@ private:
 
 	Engine engine;
 
+	// Experimental perspective wireframe view. Simulation and UI remain 2D.
+	bool experimental3D = false;
+
 	// These are the pending ShipEvents that have yet to be processed.
 	std::list<ShipEvent> eventQueue;
 	bool handledFront = false;
